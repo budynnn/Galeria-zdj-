@@ -1,0 +1,78 @@
+/* style do logowania, identyczny z rejestracją */
+body {
+  background: black;
+  font-family: sans-serif;
+  color: white;
+  text-align: center;
+}
+
+main {
+  background: #558581;
+  width: 80%;
+  max-width: 700px;
+  margin: 80px auto;
+  border-radius: 80px;
+  padding: 60px 20px;
+}
+
+#log {
+  font-size: 60px;
+  margin-bottom: 30px;
+  text-shadow: 0 0 10px rgba(255,255,255,0.4);
+  font-weight: bold;
+}
+
+p.fo {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 20px 0 10px;
+}
+
+input[type="text"],
+input[type="password"] {
+  padding: 12px 15px;
+  font-size: 18px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  width: 60%;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+button {
+  background: transparent;
+  border: 4px solid #00ffff;
+  color: #ffffff;
+  padding: 20px 60px;
+  font-size: 24px;
+  border-radius: 16px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  box-shadow: 0 0 25px #00ffff, inset 0 0 25px #00ffff;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #00ffff;
+  color: #111111;
+  box-shadow: 0 0 50px #00ffff, inset 0 0 50px #00ffff;
+  transform: scale(1.08);
+}
+
+a {
+  display: inline-block;
+  margin-top: 25px;
+  color: #00ffff;
+  font-size: 18px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: white;
+}
+main{
+  height: 700px
+}

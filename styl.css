@@ -1,0 +1,55 @@
+body {
+    background-color: black;
+}
+header{
+    width: 100%;
+    background-color: #558581;
+    height: 300px;
+    border-radius: 300px;
+    font-size: 200px;
+    text-align: center;
+    color: white;
+    font-family: sans-serif;
+}
+main{
+    width: 100%;
+    background-color: #CADEDD;
+    height: 200px;
+    border-radius: 300px;
+    text-align: center;
+}
+.slider{
+    text-align: center;
+}
+aside{
+    width: 100%;
+    background-color: #304d4b;
+    height: 200px;
+    border-radius: 300px;
+    text-align: center;
+}
+a{
+    text-decoration: none;
+    color: white;
+   
+}
+button {
+  background: transparent;
+  border: 4px solid #00ffff;
+  color: #ffffff;
+  padding: 30px 90px;
+  font-size: 28px;   
+  border-radius: 16px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  box-shadow: 0 0 25px #00ffff, inset 0 0 25px #00ffff;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #00ffff;
+  color: #111111;
+  box-shadow: 0 0 50px #00ffff, inset 0 0 50px #00ffff;
+  transform: scale(1.08); 
+}
